@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" role="img" aria-label="Клеопатра - клиника красоты и здоровья">
+  <g transform="translate(10,10) scale(0.7)">
+    <circle cx="100" cy="100" r="93" fill="#ffffff" stroke="#0c4a8a" stroke-width="3"/>
+    <circle cx="100" cy="100" r="84" fill="none" stroke="#3b82c4" stroke-opacity="0.25" stroke-width="1.5"/>
+    <g fill="#3b82c4" fill-opacity="0.85">
+      <path d="M43 120 C30 106 32 82 48 70 C58 88 57 108 43 120 Z"/>
+      <path d="M157 120 C170 106 168 82 152 70 C142 88 143 108 157 120 Z"/>
+    </g>
+    <g fill="#0c4a8a">
+      <path d="M68 122 C50 100 52 66 74 50 C88 74 87 102 68 122 Z"/>
+      <path d="M132 122 C150 100 148 66 126 50 C112 74 113 102 132 122 Z"/>
+      <path d="M100 34 C119 62 119 98 100 122 C81 98 81 62 100 34 Z"/>
+    </g>
+    <path d="M36 132 H72 L82 132 L90 116 L100 146 L108 126 L114 132 H164" fill="none" stroke="#3b82c4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M62 154 Q100 170 138 154" fill="none" stroke="#0c4a8a" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="175" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="44" letter-spacing="3" fill="#0d1b2a">КЛЕОПАТРА</text>
+  <text x="177" y="112" font-family="Verdana, Arial, sans-serif" font-size="12.5" letter-spacing="2.2" fill="#3b82c4">КЛИНИКА КРАСОТЫ И ЗДОРОВЬЯ</text>
+  <path d="M177 128 H490" stroke="#0c4a8a" stroke-opacity="0.2" stroke-width="1.5"/>
+</svg>
